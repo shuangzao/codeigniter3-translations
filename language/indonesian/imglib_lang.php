@@ -17,6 +17,7 @@ $lang['imglib_unsupported_imagecreate'] = 'Server anda tidak mendukung fungsi GD
 $lang['imglib_gif_not_supported'] = 'Gambar GIF sering tidak didukung karena pembatasan perizinan. Anda mungkin harus menggunakan gambar JPG atau PNG.';
 $lang['imglib_jpg_not_supported'] = 'Gambar JPG tidak didukung.';
 $lang['imglib_png_not_supported'] = 'Gambar PNG tidak didukung.';
+$lang['imglib_webp_not_supported'] = 'Gambar WEBP tidak didukung.';
 $lang['imglib_jpg_or_png_required'] = 'Protokol mengukur gambar ulang yang ditentukan dalam preferensi Anda hanya bekerja dengan jenis gambar JPEG atau PNG.';
 $lang['imglib_copy_error'] = 'Terjadi kesalahan ketika mencoba untuk mengganti berkas. Pastikan direktori berkas Anda dapat ditulis.';
 $lang['imglib_rotate_unsupported'] = 'Rotasi gambar sepertinya tidak didukung oleh server Anda.';
