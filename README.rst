@@ -50,7 +50,7 @@ greek                    3.1.5        xargr               Grigoris Charamidis
 gujarati                 3.1.10       sajid19991          Sajid Mathupotra
 hindi                    3.1.5        shindesushilkumar   Sushilkumar Shinde
 hungarian                3.1.11       orionstar           László Bóra
-indonesian               3.1.10       ridho1991           Mutasim Ridlo
+indonesian               3.1.11       ridho1991           Mutasim Ridlo
 italian                  3.1.5        ster                Stefano Mazzega
 japanese                 3.1.11*      ytetsuro            ytetsuro 
 khmer                    3.1.5        Chanthoeun          Chanthoeun Kim

@@ -12,6 +12,7 @@ Release Date: Unreleased
    
 -   Updated Translations
     
+      - indonesian
       - japanese
       - thai
       
